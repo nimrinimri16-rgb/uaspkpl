@@ -12,7 +12,7 @@ class AlatPage extends StatelessWidget {
       content: Row(
         children: [
           AppSidebar(),
-          Expanded(child: Center(child: Text("Ini Halaman AlatPage"))),
+          Expanded(child: Center(child: Text("Ini Menu Alat"))),
         ],
       ),
     );
